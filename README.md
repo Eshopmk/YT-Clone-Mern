@@ -75,3 +75,16 @@ Developed as a **capstone MERN project** for Internshala training.
 ## GitHub Repository
 You can view the full source code here:  
 👉 [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME](https://github.com/Eshopmk/YT-Clone-Mern)
+
+## Important Note
+The `node_modules` folders have been deleted before submission to reduce file size, as per standard practice.  
+To run the project locally, please install the dependencies using:
+
+### For server:
+```bash
+cd server
+npm install
+
+For client:
+cd client
+npm install
