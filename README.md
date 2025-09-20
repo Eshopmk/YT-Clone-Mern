@@ -72,3 +72,6 @@ YT-Clone-Mern/
 
 ## 👨‍💻 Author
 Developed as a **capstone MERN project** for Internshala training.  
+## GitHub Repository
+You can view the full source code here:  
+👉 [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME](https://github.com/Eshopmk/YT-Clone-Mern)
